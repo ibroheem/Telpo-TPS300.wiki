@@ -1,1 +1,1 @@
-*Configuration For C++ Compilation
++ [[Configuration For C++ Compilation|iner]]
