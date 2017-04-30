@@ -11,5 +11,9 @@ For example:
         ....
     }</pre>
 
-The C++ compilation is quite different from C's.
-You must've noticed a lot of errors when compiling the C++ code even if the C++ compiler was used.
+To get the idea of why this is necessary, [Read this](http://stackoverflow.com/questions/1041866/in-c-source-what-is-the-effect-of-extern-c)
+
+Summary of the story: The C++ compilation is quite different from C's.
+
+2. Making changes to the build files
+
